@@ -1,0 +1,57 @@
+.ingredients {
+  margin: 30px 0;
+}
+
+.ingredients h2 {
+  font-size: 1.8rem;
+  color: #c41e3a;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.ingredients-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.ingredient-item:hover {
+  background-color: #f9f9f9;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 4px;
+}
+
+.ingredient-item:last-child {
+  border-bottom: none;
+}
+
+.ingredient-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.ingredient-quantity {
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .ingredient-item {
+    flex-direction: column;
+  }
+  
+  .ingredient-quantity {
+    margin-top: 4px;
+    font-size: 0.9rem;
+  }
+}
+
